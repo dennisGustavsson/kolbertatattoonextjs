@@ -17,8 +17,18 @@ const Hero = () => (
 				width={300}
 				height={400}
 				src='/images/Component-hero.svg'
-				alt='Dekorativ form'
-				className='portrait-shape'
+				alt=''
+				aria-hidden='true'
+				className='portrait-shape portrait-shape--primary'
+				loading='lazy'
+			/>
+			<Image
+				width={300}
+				height={400}
+				src='/images/Component-hero.svg'
+				alt=''
+				aria-hidden='true'
+				className='portrait-shape portrait-shape--secondary'
 				loading='lazy'
 			/>
 			{/* <!---HERO CONTENT SECTION--> */}
@@ -35,6 +45,9 @@ const Hero = () => (
 				<div className='hidden min-[1025px]:block w-full z-10'>
 					<HeroText className='py-8' />
 				</div>
+				<div className='block min-[1025px]:hidden w-full hero__mobile-intro'>
+					<HeroText />
+				</div>
 			</div>
 
 			<div className='hero__images'>
@@ -44,23 +57,23 @@ const Hero = () => (
 					animate={{ opacity: 1, x: 0 }}
 					transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
 				>
-					<Image
-						src={heroPortrait}
-						alt='Tatueringsarbete av Caroline'
-						className='portrait-img'
-						height={800}
-						width={600}
-						priority
-						fetchPriority='high'
-						quality={75}
-					/>
+					<div className='portrait-visual'>
+						<Image
+							src={heroPortrait}
+							alt='Porträtt av tatueraren Caroline'
+							className='portrait-img'
+							height={800}
+							width={600}
+							sizes='(min-width: 1025px) 820px, 115vw'
+							priority
+							fetchPriority='high'
+							quality={75}
+						/>
+					</div>
 				</motion.div>
 			</div>
 
 			<ScrollIndicator />
-		</div>
-		<div className='block min-[1025px]:hidden w-full z-10'>
-			<HeroText className='py-20 md:py-32' />
 		</div>
 	</section>
 );
