@@ -68,7 +68,7 @@
       transform-origin: center;
       animation: slow-rotate 120s linear infinite;
       height: auto;
-      opacity: 0.22;
+      opacity: 0.5;
 
       &--primary {
         top: 35%;
@@ -99,7 +99,7 @@
       }
 
       @include breakpoints.lg {
-        opacity: 0.3;
+        opacity: 0.4;
 
         &--primary {
           top: 34%;
@@ -163,10 +163,10 @@
         font-weight: 400;
         line-height: 1;
         text-align: left;
-        font-size: clamp(2.5rem, 11vw, 7rem);
+        font-size: clamp(3rem, 11vw, 7rem);
         z-index: 4;
-        color: variables.$color-off-white;
-        text-shadow: variables.$text-shadow-hero;
+        color: variables.$color-golden-earth;
+        // text-shadow: variables.$text-shadow-hero;
         background: transparent;
         margin-top: clamp(6rem, 15svh, 8rem);
 
@@ -176,7 +176,7 @@
 
         @include breakpoints.lg {
           display: block;
-          color: variables.$color-off-white;
+          color: variables.$color-golden-earth;
           padding-bottom: 1rem; // Minskade avståndet till texten under
           text-align: center;
           position: relative;
@@ -186,7 +186,7 @@
           margin: 0;
           width: min-content; // Bryter rubriken till två rader
           padding-bottom: 0;
-          text-shadow: variables.$text-shadow-hero;
+          // text-shadow: variables.$text-shadow-hero;
         }
       }
 
@@ -211,6 +211,12 @@
           font-size: clamp(1.35rem, 5.5vw, 2rem);
           line-height: 1.15;
           text-align: left;
+          // color: #2b2d15;
+        }
+
+        .line3--standard-font {
+          font-family: var(--font-eb-garamond), ui-serif, Georgia, serif;
+          font-weight: bold;
         }
 
         .line3:first-child {
@@ -469,7 +475,7 @@
     font-size: 6rem;
     text-wrap: wrap;
     color: variables.$color-off-white;
-    text-shadow: variables.$text-shadow-hero;
+    // text-shadow: variables.$text-shadow-hero;
     background: transparent;
 
     @include breakpoints.lg {
@@ -483,7 +489,7 @@
     display: inline-block;
     font-family: var(--font-eb-garamond), ui-serif, Georgia, serif;
     color: variables.$color-white;
-    text-shadow: variables.$text-shadow-hero;
+    // text-shadow: variables.$text-shadow-hero;
     font-weight: 700;
     background: transparent;
   }
